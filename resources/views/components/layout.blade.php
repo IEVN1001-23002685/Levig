@@ -15,21 +15,21 @@
 <body class="box-border p-0 m-0 font-lexend">
     <header class="flex flex-col items-center">
         <nav class="z-10 flex flex-row items-center justify-around w-full p-2 bg-secondary-text">
-            <a href="" aria-label="Ir a la página de inicio">
+            <a href="{{ url('/') }}" aria-label="Ir a la página de inicio">
                 <img src="{{ asset('icons/Levig-horizontal.svg') }}" alt="" class="w-[350px] h-[75px]">
             </a>
             <ul class="flex flex-row gap-4 list-none">
                 <li>
-                    <a href="" class="text-base text-none text-primary-text">Nosotros</a>
+                    <a href="{{ url('/servicios') }}" class="text-base text-none text-primary-text ">Servicios</a>
                 </li>
                 <li>
-                    <a href="" class="text-base text-none text-primary-text ">Servicios</a>
+                    <a href="{{ url('/clientes') }}" class="text-base text-none text-primary-text">Clientes</a>
                 </li>
                 <li>
-                    <a href="" class="text-base text-none text-primary-text">Clientes</a>
+                    <a href="{{ url('/permisos') }}" class="text-base text-none text-primary-text">Permisos</a>
                 </li>
                 <li>
-                    <a href="" class="text-base text-none text-primary-text">Permisos</a>
+                    <a href="{{ url('/nosotros') }}" class="text-base text-none text-primary-text">Nosotros</a>
                 </li>
             </ul>
             <button class="p-4 m-4 text-base cursor-pointer rounded-3xl bg-secondary">
@@ -37,6 +37,7 @@
             </button>
         </nav>
     </header>
+
     <main>
         {{ $slot }}
     </main>

@@ -5,37 +5,37 @@
             Tu seguridad es nuestra prioridad
         </h1>
         <p class="w-2/4 text-lg text-center text-secondary-text">
-            Seguridad privada profesional para empresas y residencias. Tecnología de punta y personal altamente
-            capacitado para tu tranquilidad.
+            Empresa de seguridad privada en León, Guanajuato. Servicios profesionales para empresas y residencias con
+            tecnología avanzada y personal certificado.
         </p>
         <article class="flex flex-row items-end justify-center w-full gap-4">
             <div class="w-1/6 text-left h-72 rounded-3xl bg-secondary-text">
                 <h2 class="px-8 py-4 text-3xl text-primary-text">Confianza garantizada</h2>
                 <p class="px-8 text-base text-quinary">
-                    Desde el 2023 brindando seguridad a clientes corporativos y particulares en todo León
-                    Guanajuato.
+                    Desde 2023 protegemos a clientes corporativos y residenciales en León y otras ciudades de México.
                 </p>
             </div>
             <div class="w-1/6 text-left h-72 rounded-3xl bg-secondary-text">
                 <h2 class="px-8 py-4 text-3xl text-primary-text">Personal certificado</h2>
                 <p class="px-8 text-base text-quinary">
-                    Guardias capacitados con formación continua y protocolos internacionales de protección.
+                    Guardias privados capacitados con formación continua y protocolos internacionales de protección.
                 </p>
             </div>
             <figure>
-                <img src="{{ asset('images/img-01.png') }}" alt="Logotipo de Levig Seguridad Privada"
+                <img src="{{ asset('images/IMG-20250825-WA0004.jpg') }}"
+                    alt="Guardias y logotipo de Levig Seguridad Privada en León Guanajuato"
                     class="w-[460px] h-[340px] rounded-3xl object-cover">
             </figure>
             <div class="w-1/6 text-left h-72 rounded-3xl bg-secondary-text">
                 <h2 class="px-8 py-4 text-3xl text-primary-text">Cumplimiento legal</h2>
                 <p class="px-8 text-base text-quinary">
-                    Más de 2 años de experiencia brindando seguridad en todo el país.
+                    Más de 2 años de experiencia y permisos oficiales para operar en todo México.
                 </p>
             </div>
             <div class="w-1/6 text-left h-72 rounded-3xl bg-secondary-text">
                 <h2 class="px-8 py-4 text-3xl text-primary-text">Tecnología avanzada</h2>
                 <p class="px-8 text-base text-quinary">
-                    Sistemas de vigilancia, control de acceso y monitoreo 24/7 con tecnología de última generación.
+                    Sistemas de videovigilancia, control de acceso y monitoreo 24/7 de última generación.
                 </p>
             </div>
         </article>
@@ -44,34 +44,35 @@
         <h2 class="p-12 m-12 text-5xl text-left text-primary-text">Algunos de nuestros clientes</h2>
         <article class="flex flex-row items-center justify-center w-full px-12">
             <figure class="flex flex-col w-1/3 m-4 h-1/3">
-                <img src="{{ asset('images/clientes.webp') }}" alt="Residencial Capellanía con seguridad privada"
+                <img src="{{ asset('images/clientes.webp') }}"
+                    alt="Residencial Capellanía en León con seguridad privada de Levig"
                     class="block w-full shadow-2xl rounded-3xl">
                 <figcaption>
                     <h3 class="px-2 py-4 text-3xl font-medium">Capellanía Residencial</h3>
                     <p class="px-2 py-2 text-base">
-                        Representa el estándar de seguridad y comunidad con acceso controlado.
+                        Comunidad protegida con acceso controlado y vigilancia privada profesional.
                     </p>
                 </figcaption>
             </figure>
             <figure class="flex flex-col w-1/3 m-4">
-                <img src="{{ asset('images/clientes-02.jpg') }}" alt="Fraccionamiento Quinta los Naranjos"
+                <img src="{{ asset('images/clientes-02.jpg') }}"
+                    alt="Fraccionamiento Quinta los Naranjos protegido con seguridad privada"
                     class="block w-full shadow-2xl rounded-3xl">
                 <figcaption>
                     <h3 class="px-2 py-4 text-3xl font-medium">Quinta los Naranjos</h3>
                     <p class="px-2 py-2 text-base">
-                        Levig integra tecnología, prevención y respuesta ágil para garantizar la tranquilidad de sus
-                        residentes.
+                        Seguridad preventiva, respuesta inmediata y tecnología de vanguardia para sus residentes.
                     </p>
                 </figcaption>
             </figure>
             <figure class="flex flex-col w-1/3 m-4">
                 <img src="{{ asset('images/clientes-03.jpg') }}"
-                    alt="Residencial Azahares de la India con caseta de vigilancia"
+                    alt="Residencial Azahares de la India con caseta de vigilancia privada"
                     class="block w-full shadow-2xl rounded-3xl">
                 <figcaption>
                     <h3 class="px-2 py-4 text-3xl font-medium">Residencial Azahares de la India</h3>
                     <p class="px-2 py-2 text-base">
-                        Gracias a su acceso controlado, caseta de vigilancia y zonas comunes seguras.
+                        Acceso controlado, caseta de vigilancia y zonas comunes seguras para sus habitantes.
                     </p>
                 </figcaption>
             </figure>
@@ -82,12 +83,12 @@
             <h2 class="p-8 text-5xl text-center text-primary-text">¿Por qué elegir Levig?</h2>
             <picture class="flex flex-row w-full gap-4 py-8">
                 <div class="w-1/2 max-h-[30rem] items-center justify-center flex">
-                    <img src="{{ asset('images/equipo-2.jpeg') }}" alt="Equipo de seguridad Levig trabajando"
-                        class="h-full rounded-3xl">
+                    <img src="{{ asset('images/IMG-20250910-WA0002.jpg') }}"
+                        alt="Equipo operativo de Levig Seguridad en acción" class="h-full rounded-3xl">
                 </div>
                 <div class="w-1/2 max-h-[30rem] items-center justify-center flex">
-                    <img src="{{ asset('images/equipo.png') }}" alt="Guardias certificados de Levig Seguridad"
-                        class="h-full rounded-3xl ">
+                    <img src="{{ asset('images/IMG-20250910-WA0003.jpg') }}"
+                        alt="Guardias certificados de Levig en León Guanajuato" class="h-full rounded-3xl ">
                 </div>
             </picture>
             <article class="flex flex-row justify-center w-full gap-4 py-8">
@@ -222,9 +223,59 @@
                 </ul>
             </article>
             <article class="flex flex-col w-1/2 px-20">
-                <img src="{{ asset('images/permiso.jpg') }}" alt="Certificado oficial de operación de Levig Seguridad"
-                    class="h-[500px] rounded-3xl">
+                <img src="{{ asset('images/IMG-20250825-WA0001.jpg') }}"
+                    alt="Certificado oficial de operación de Levig Seguridad" class="h-[500px] rounded-3xl">
             </article>
         </div>
     </section>
+    <section class="flex flex-col items-center justify-center min-w-full">
+        <h2 class="text-5xl text-center text-primary-text">
+            Generamos valor en tu seguridad de 3 maneras
+        </h2>
+        <article class="grid grid-cols-4 grid-rows-4 gap-4 px-12 py-12">
+            <div
+                class="relative flex flex-col justify-center w-full col-span-2 row-span-2 p-12 bg-gradient-to-t from-primary to-secondary-text rounded-3xl h-4/5 top-24">
+                <span class="block mb-2 text-5xl">-40%</span>
+                <h3 class="mb-2 text-2xl font-semibold text-gray-800">
+                    Reducción en incidentes de riesgo
+                </h3>
+                <p class="text-xl leading-relaxed text-gray-600">
+                    Implementamos protocolos de seguridad avanzados y personal altamente capacitado, lo que reduce en
+                    más de un 40% los incidentes en empresas y residencias.
+                </p>
+            </div>
+            <div class="col-span-2 col-start-3 row-span-2">
+                <img src="{{ asset('images/WhatsApp Image 2025-08-25 at 11.16.57_cf.jpg') }}"
+                    alt="Equipo de seguridad en acción reduciendo riesgos"
+                    class="relative w-full rounded-3xl h-4/5 top-24">
+            </div>
+            <div class="row-span-2 row-start-3">
+                <img src="{{ asset('images/IMG-20250825-WA0002.jpg') }}"
+                    alt="Personal de vigilancia monitoreando instalaciones" class="w-full rounded-3xl">
+            </div>
+            <div
+                class="flex flex-col justify-center w-full col-span-2 row-span-2 row-start-3 p-12 bg-gradient-to-t from-secondary-text to-tertiary rounded-3xl">
+                <span class="block mb-2 text-5xl">3 min</span>
+                <h3 class="mb-2 text-2xl font-semibold text-gray-800">
+                    Respuesta inmediata ante emergencias
+                </h3>
+                <p class="text-xl leading-relaxed text-gray-600">
+                    Nuestro monitoreo 24/7 y comunicación en tiempo real garantizan tiempos de reacción menores a 3
+                    minutos en situaciones críticas.
+                </p>
+            </div>
+            <div
+                class="flex flex-col justify-center w-full col-start-4 row-span-2 row-start-3 p-12 bg-gradient-to-t from-secondary-text to-primary rounded-3xl">
+                <span class="block mb-2 text-5xl">+95%</span>
+                <h3 class="mb-2 text-2xl font-semibold text-gray-800">
+                    Clientes satisfechos y protegidos
+                </h3>
+                <p class="text-xl leading-relaxed text-gray-600">
+                    Más del 95% de nuestros clientes renuevan cada año gracias a la confianza, tranquilidad y resultados
+                    efectivos que brindamos en cada servicio de seguridad.
+                </p>
+            </div>
+        </article>
+    </section>
+
 </x-layout>
