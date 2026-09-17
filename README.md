@@ -1,61 +1,209 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Levig
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+> Sitio web corporativo de LEVIG Seguridad Privada, S.A. de C.V., empresa de seguridad privada en León, Guanajuato, México.
 
-## About Laravel
+[![GitHub issues](https://img.shields.io/github/issues/saul-greyna/Levig?style=flat-square)](https://github.com/saul-greyna/Levig/issues)
+[![GitHub stars](https://img.shields.io/github/stars/saul-greyna/Levig?style=flat-square)](https://github.com/saul-greyna/Levig/stargazers)
+[![GitHub license](https://img.shields.io/github/license/saul-greyna/Levig?style=flat-square)](https://github.com/saul-greyna/Levig/blob/main/LICENSE)
+[![Laravel](https://img.shields.io/badge/Laravel-12.x-ff2d20?logo=laravel)](https://laravel.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-06b6d4?logo=tailwindcss)](https://tailwindcss.com/)
+[![PHP](https://img.shields.io/badge/PHP-8.2-777bb4?logo=php)](https://www.php.net/)
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Tabla de contenidos
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+- [Acerca del proyecto](#acerca-del-proyecto)
+- [Características](#características)
+- [Tecnologías](#tecnologías)
+- [Estructura del proyecto](#estructura-del-proyecto)
+- [Requisitos previos](#requisitos-previos)
+- [Instalación](#instalación)
+- [Uso](#uso)
+- [Rutas](#rutas)
+- [Diseño personalizado](#diseño-personalizado)
+- [Contribución](#contribución)
+- [Licencia](#licencia)
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Acerca del proyecto
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+**LEVIG Seguridad Privada** es una empresa de seguridad privada con sede en León, Guanajuato, México. Este sitio web sirve como presencia digital institucional de la empresa, mostrando sus servicios, clientes y permisos oficiales de operación.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## Características
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- **Sitio institucional** con diseño profesional y responsive
+- **Sección de clientes** mostrando comunidades residenciales protegidas
+- **Permisos oficiales** de operación municipal y estatal
+- **Tipografía personalizada:** Lexend Deca
+- **Colores personalizados:** Paleta de tonos tierra/dorado
+- **SEO básico:** robots.txt, estructura semántica
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+## Tecnologías
 
-## Contributing
+| Tecnología | Versión | Propósito |
+|------------|---------|-----------|
+| Laravel | ^12.0 | Framework PHP backend |
+| PHP | ≥ 8.2 | Lenguaje del servidor |
+| Tailwind CSS | ^3.4 | Framework CSS utility-first |
+| Vite | ^7.0.4 | Build tool y dev server |
+| SQLite | — | Base de datos (archivos) |
+| Blade | — | Motor de plantillas |
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+---
 
-## Code of Conduct
+## Estructura del proyecto
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+```
+Levig/
+├── artisan                       # CLI de Laravel
+├── composer.json
+├── package.json
+├── postcss.config.js
+├── tailwind.config.js            # Tema personalizado + fuente Lexend Deca
+├── vite.config.js
+├── app/
+│   └── Http/
+│       └── Controllers/
+│           ├── HomeController.php        # Ruta /
+│           └── NosotrosController.php    # Ruta /nosotros
+├── public/
+│   ├── fonts/Lexend_Deca/        # Fuente personalizada
+│   ├── icons/                    # Logos SVG (horizontal y vertical)
+│   └── images/                   # Fotos de empresa y clientes
+├── resources/
+│   ├── css/app.css               # Directivas Tailwind + @font-face
+│   ├── js/
+│   │   ├── app.js
+│   │   └── bootstrap.js          # Setup de Axios
+│   └── views/
+│       ├── components/
+│       │   └── layout.blade.php  # Layout principal (navbar + footer)
+│       ├── home/
+│       │   └── index.blade.php   # Página de inicio (281 líneas)
+│       └── nosotros/
+│           └── index.blade.php   # Página Nosotros (93 líneas)
+├── routes/
+│   └── web.php                   # 2 rutas: / y /nosotros
+└── database/
+    └── database.sqlite           # Base de datos SQLite
+```
 
-## Security Vulnerabilities
+---
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+## Requisitos previos
 
-## License
+- PHP ≥ 8.2
+- Composer
+- Node.js ≥ 18
+- npm
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+---
+
+## Instalación
+
+```bash
+# Clonar el repositorio
+git clone https://github.com/saul-greyna/Levig.git
+cd Levig
+
+# Instalar dependencias PHP
+composer install
+
+# Instalar dependencias JS
+npm install
+
+# Configurar entorno
+cp .env.example .env
+php artisan key:generate
+
+# Crear base de datos SQLite
+touch database/database.sqlite
+
+# Ejecutar migraciones
+php artisan migrate
+```
+
+---
+
+## Uso
+
+### Desarrollo
+
+```bash
+# Ejecutar todos los servicios (recomendado)
+composer dev
+
+# O ejecutar individualmente
+php artisan serve          # http://localhost:8000
+npm run dev                # Vite HMR
+```
+
+### Build de producción
+
+```bash
+npm run build
+```
+
+### Pruebas
+
+```bash
+composer test
+```
+
+---
+
+## Rutas
+
+| Ruta | Controlador | Descripción | Estado |
+|------|-------------|-------------|--------|
+| `GET /` | HomeController | Página de inicio | ✅ Completo |
+| `GET /nosotros` | NosotrosController | Quiénes somos | ✅ Completo |
+| `GET /servicios` | — | Servicios | ❌ Pendiente |
+| `GET /clientes` | — | Clientes | ❌ Pendiente |
+| `GET /permisos` | — | Permisos oficiales | ❌ Pendiente |
+
+---
+
+## Diseño personalizado
+
+### Paleta de colores (Tailwind)
+
+| Nombre | Color | Hex |
+|--------|-------|-----|
+| primary | Beige claro | `#d9d7be` |
+| secondary | Oliva suave | `#c6c4a2` |
+| tertiary | Oro oliva | `#a29e60` |
+| quaternary | Oro oscuro | `#8e874d` |
+| quinary | Oliva profundo | `#7a703b` |
+
+### Fuente
+
+- **Lexend Deca** — variable weight TTF, incluida en `public/fonts/`
+
+---
+
+## Contribución
+
+Las contribuciones son bienvenidas. Para cambios grandes, por favor abre un issue primero.
+
+1. Haz fork del repositorio
+2. Crea una rama para tu feature (`git checkout -b feature/nueva-funcionalidad`)
+3. Haz commit de tus cambios (`git commit -m 'Agregar nueva funcionalidad'`)
+4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
+5. Abre un Pull Request
+
+---
+
+## Licencia
+
+Distribuido bajo la licencia MIT. Consulta `LICENSE` para más información.
+
+---
+
+**Desarrollado por [Saul Greyna](https://github.com/saul-greyna)**
